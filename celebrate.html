@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Celebrate | Happy Birthday Rakshin</title>
+  <meta name="description" content="Blow out the candles and celebrate Rakshin's special day.">
+  <meta property="og:title" content="Celebrate | Birthday Celebration">
+  <meta property="og:description" content="Make a wish and celebrate Rakshin's birthday with an interactive cake.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/images/icons/favicon.svg">
+  <meta name="theme-color" content="#FF6B9D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/cake.css">
+  <style>.scroll-progress{position:fixed;top:0;left:0;height:3px;background:#FF6B9D;z-index:9999;width:0%}</style>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <main>
+    <section id="page3" aria-labelledby="cake-title">
+      <div class="cake-decor" aria-hidden="true"></div>
+      <div class="cake-celebration">
+        <p class="cake-eyebrow">A little birthday magic</p>
+        <h1 id="cake-title">Make a wish!</h1>
+        <p class="cake-instructions">Click all five candle flames to blow them out.</p>
+
+        <div class="cake-stage">
+          <div class="cake" role="group" aria-label="A three-tier birthday cake with five lit candles">
+            <div class="cake-layer cake-layer--bottom"></div>
+            <div class="cake-layer cake-layer--middle"></div>
+            <div class="cake-layer cake-layer--top"></div>
+            <div class="cake-sprinkles" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="candles">
+              <div class="candle"><button class="fire" type="button" aria-label="Blow out candle 1"></button></div>
+              <div class="candle"><button class="fire" type="button" aria-label="Blow out candle 2"></button></div>
+              <div class="candle"><button class="fire" type="button" aria-label="Blow out candle 3"></button></div>
+              <div class="candle"><button class="fire" type="button" aria-label="Blow out candle 4"></button></div>
+              <div class="candle"><button class="fire" type="button" aria-label="Blow out candle 5"></button></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="birthday-message" hidden aria-live="polite">
+          <p class="birthday-message__title">Happy Birthday to one of the sweetest and most wonderful people I've ever met!</p>
+          <p>Mai bahot bahot lucky hoon ki tum meri dost ho. You are the best, jaisa maine chat mein pin karke rakha hai! 🤣</p>
+          <p>I hope tum hamesha khush raho, tumhari saari wishes poori hon. Tum duniya ki saari khushiyan deserve karti ho. I hope ye saal tumhare liye bahot saari khushiyan, nayi memories, naye adventures aur success lekar aaye.</p>
+          <p>Hamesha aise hi rehna aur khud ko tootne mat dena. Once again, happiest birthday! 🥳✨</p>
+          <a class="btn btn-primary cake-next" href="gift.html">Special Gift 🎁</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <div class="confetti-container" aria-hidden="true"></div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/cake.js"></script>
+</body>
+</html>
